@@ -1,1 +1,1 @@
-Welcome to the batch-insights wiki!
+[Developer Guide](https://github.com/Azure/batch-insights/wiki/Development)
