@@ -2,7 +2,7 @@ If the Batch Explorer built in charts don't fit your need to can query applicati
 
 
 ## Go to the query page of application insights
-Browse to your application insights app in the [Azure portal](https://ms.portal.azure.com/#blade/HubsExtension/Resources/resourceType/microsoft.insights%2Fcomponents) then clicking on the `Analytics` button
+Browse to your application insights app in the [Azure portal](https://ms.portal.azure.com/#blade/HubsExtension/Resources/resourceType/microsoft.insights%2Fcomponents) then clicking on the `Logs` tab
 
 ## Query examples
 
